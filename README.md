@@ -14,6 +14,8 @@ A proposta central do sistema é oferecer um método simples, rápido e intelige
 Além disso, o projeto contribui para que gestores tenham acesso a métricas anônimas e agregadas, permitindo decisões mais estratégicas e humanizadas, sem violar a privacidade dos usuários.
 
 ## Descrição da Solução IOT
+O projeto foi feito no Wokwi Simulator, utilizando a biblioteca "ThingSpeak", o arquivo "diagram.json" possui o esp32 e os potenciometros e o "sketch.ino" possui o código fonte.
+
 O propósito principal da parte de IOT do nosso projeto é a vizualição de métricas relacionadas a saúde do usuário, o usuário teria algum tipo de equipamento, como algum smart watch, que mediria dados como
 batimentos cardiacos ou estresse e geraria um gráfico/dashboard comparando seus valores durante o dia para saber quando o usuário esta mais estressado ou ansioso e também notificando o usuário quando o 
 mesmo tiver com valores altos de estresse e recomendando um descanso ou algum contato com psicólogos da empresa para sua saúde mental.
